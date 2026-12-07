@@ -30,10 +30,10 @@
   },
   "dependencies": {
     "@better-auth/utils": "^0.5.1",
-    "@neondatabase/serverless": "^1.2.1",
+    "@neondatabase/serverless": "^1.2.2",
     "@types/ws": "^8.18.2",
     "drizzle-orm": "^0.45.4",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "dotenv-cli": "^11.1.0",
